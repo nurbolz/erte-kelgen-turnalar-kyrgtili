@@ -1,0 +1,48 @@
+/* Кошумча стилдер: "Чыгарма жөнүндө" жана конструктор. main.css'тен кийин жүктөлөт. */
+.bighero{position:relative;border-radius:18px;overflow:hidden;background:var(--paper);margin-bottom:10px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+.bighero svg{display:block;width:100%;height:300px}
+.herotext{padding:20px 24px 26px}
+.herotext h2{margin:0 0 4px;font-size:clamp(1.8rem,5vw,3rem);border:none}
+.author{color:var(--wine);font-style:italic;font-size:1.2rem;margin:0 0 10px}
+a.btn{display:inline-block;text-decoration:none}
+h2.sec{display:block;margin:34px 0 14px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.clean{list-style:none;padding:0;margin:0}.clean li{padding:6px 0;border-bottom:1px dashed #d8c9a5}
+.wide{margin-bottom:16px}
+.steps{padding-left:22px}.steps li{margin:6px 0}
+.quote{background:var(--green2);color:var(--paper);border-radius:14px;padding:6px 22px 14px}
+.quote h3{color:#f0c987}
+.themes .theme{text-align:center}.theme span{font-size:2.2rem}
+.pc{text-align:center}.av{width:64px;height:64px;border-radius:50%;margin:0 auto 8px;background:var(--wine);color:var(--paper);font-size:1.8rem;display:flex;align-items:center;justify-content:center}
+.idea{background:var(--paper);border-left:6px solid var(--wine);border-radius:10px;padding:8px 22px;font-size:1.08rem}
+.howto{background:var(--paper);border-radius:12px;padding:14px 14px 14px 36px;margin:10px 0}
+.stepttl{color:var(--green);margin:14px 0 6px}
+.picker button{padding:12px 20px;font-size:1.05rem}
+.builder{grid-template-columns:minmax(260px,420px) 1fr}
+.stage{padding:14px}#figure{max-height:640px}
+.cats button{font-weight:bold;border-width:2px}
+.cats button[data-c=clothes]{border-color:#5b4a8a}.cats button[data-c=hats]{border-color:#7a2231}
+.cats button[data-c=shoes]{border-color:#6f5a3f}.cats button[data-c=acc]{border-color:#c28b1e}
+.cats button.on{color:#fff}
+.cats button[data-c=clothes].on{background:#5b4a8a}.cats button[data-c=hats].on{background:#7a2231}
+.cats button[data-c=shoes].on{background:#6f5a3f}.cats button[data-c=acc].on{background:#c28b1e}
+.items{display:grid;grid-template-columns:repeat(auto-fill,minmax(110px,1fr));gap:10px}
+.ic{display:flex;flex-direction:column;align-items:center;gap:4px;background:#fff;border:2px solid #ddd0b0;border-radius:12px;padding:6px;cursor:pointer;font:inherit;transition:.2s}
+.ic:hover{transform:translateY(-2px);border-color:var(--green2)}
+.ic.on{border-color:var(--wine);background:#fbeef0;box-shadow:0 0 0 3px rgba(122,34,49,.2)}
+.ic svg{width:100%;height:84px;background:var(--bg);border-radius:8px}
+.ic b{font-size:.85rem;line-height:1.2}
+.ic small{font-size:.65rem;color:var(--brown);font-style:italic}
+.layer.new{animation:appear .5s ease}
+@keyframes appear{from{opacity:0;transform:translateY(-10px)}}
+@media(max-width:720px){.builder{grid-template-columns:1fr}.stage{max-width:300px}.items{grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}.bighero svg{height:200px}}
+
+/* Туура жооптордун калкып чыгуучу тизмеси */
+.btn.wine{background:var(--wine)}.btn.wine:hover{background:#5c1a26}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;padding:16px;z-index:50;animation:fade .25s}
+.modal[hidden]{display:none}
+.modal-box{background:var(--bg);border-radius:16px;max-width:460px;width:100%;max-height:85vh;overflow:auto;padding:20px 24px;position:relative;border-top:6px solid var(--wine)}
+.modal-box h3{margin-top:0;color:var(--green)}
+.modal-box h4{margin:12px 0 4px;color:var(--wine)}
+.modal-box ul{margin:0;padding-left:20px}
+.close{position:absolute;top:10px;right:12px;border:none;background:none;font-size:1.4rem;cursor:pointer;color:var(--brown)}
